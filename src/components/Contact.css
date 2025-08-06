@@ -1,0 +1,92 @@
+.contact-wrapper {
+  display: flex;
+  flex-wrap: wrap;
+  background: #0e0b1f;
+  color: #fff;
+  padding: 4rem 2rem;
+  min-height: 100vh;
+  gap: 2rem;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.contact-info {
+  flex: 1;
+  min-width: 300px;
+  max-width: 400px;
+  margin-top: 50px;
+  margin-left: 50px;
+}
+
+.contact-info h3,
+.contact-info h4 {
+  color: #b784f1;
+  margin-bottom: 0.5rem;
+  font-size:25px;
+}
+
+.contact-info p {
+  margin: 0 0 1rem;
+  font-size: 0.95rem;
+  color: #ccc;
+}
+
+.contact-form-box {
+  flex: 2;
+  background: linear-gradient(135deg, #1c1b2a, #2e2b4a);
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 0 10px rgba(128, 0, 255, 0.3);
+  min-width: 300px;
+}
+
+.contact-form-box h2 {
+  color: #fff;
+  margin-bottom: 2rem;
+}
+
+.contact-form .row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.contact-form .field {
+  flex: 1;
+  min-width: 140px;
+  margin-bottom: 1.2rem;
+}
+
+.contact-form label {
+  display: block;
+  color: #bbb;
+  margin-bottom: 0.5rem;
+  font-size: 0.9rem;
+}
+
+.p-inputtext,
+.p-inputtextarea {
+  width: 100%;
+  background-color: #2a2740;
+  border: 1px solid #444;
+  color: #fff;
+  padding: 0.75rem;
+  border-radius: 6px;
+}
+
+.recaptcha-placeholder {
+  margin: 1rem 0;
+  font-size: 0.85rem;
+  color: #aaa;
+}
+
+.submit-button {
+  width: 100%;
+  background: linear-gradient(to right, #a855f7, #7c3aed);
+  border: none;
+  color: white;
+  padding: 0.8rem 1.2rem;
+  font-size: 1rem;
+  font-weight: bold;
+  border-radius: 8px;
+  cursor: pointer;
+}
